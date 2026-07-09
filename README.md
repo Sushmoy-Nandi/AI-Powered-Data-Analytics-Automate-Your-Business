@@ -157,6 +157,4 @@ Sometimes they just need someone to look at their messy spreadsheet and say:
 
 ---
 
-*Written by Sushmoy Nandi · 2026*
-"# AI-Powered-Data-Analytics---Automate-Your-Business" 
-"# AI-Powered-Data-Analytics---Automate-Your-Business" 
+*Written by Sushmoy Nandi · 2026* 
