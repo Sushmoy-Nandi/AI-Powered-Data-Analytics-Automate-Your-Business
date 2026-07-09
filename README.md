@@ -1,4 +1,7 @@
 # AI Powered Data Analytics - Automate Your Business
+
+![AI Powered Data Analytics](Screenshot_01.png)
+
 **My friend was losing sleep over his business.**
 
 **He came to me with a messy Excel file and a lot of stress. Here's what I did.**
@@ -24,6 +27,8 @@ He opened it and said:
 ---
 
 **This is what was on his screen:**
+
+![The Problem — Raw Order Export Data](Screenshot_02.png)
 
 | Date | Consignment ID | Order ID | Customer Name | Phone | Amount |
 |------|---------------|----------|---------------|-------|--------|
@@ -53,6 +58,8 @@ He just nodded. You could see the frustration in his eyes.
 
 No wonder he couldn't sleep. He was staring at this file every night, trying to squeeze meaning out of meaningless data. It was like trying to navigate in complete darkness.
 
+![The Frustration — What can you do with raw data?](Screenshot_03.png)
+
 ---
 
 I asked him a few questions:
@@ -81,17 +88,25 @@ He looked down.
 
 ### 🛠️ What I Built for Him:
 
+![The Solution — AI-Powered Analytics Pipeline](Screenshot_04.png)
+
 **Step 1:** I took that messy Order Export and structured it into **Google Sheets** — clean, organized columns for sales, customers, investments, and daily tracking.
 
 **Step 2:** I wrote **formulas** that auto-calculate everything: revenue, profit, delivery cost, gross margins, customer lifetime value, investment categories — all updating automatically.
 
 **Step 3:** I connected **Google Apps Script** to the **Gemini AI API** (gemini-2.5-flash). Every day, the script reads the day's sales, sends the numbers to AI, and gets back a professional business analysis — written in Bangla.
 
+![The AI Brain — How the system works](Screenshot_10.png)
+
 **Step 4:** That analysis gets packaged into a clean **HTML email** and sent directly to Rahim's inbox. Every single morning. Automatically.
+
+![Daily Email Report to Owner](Screenshot_11.png)
 
 ---
 
 ### 📊 When I Showed Him the Dashboard, He Almost Cried:
+
+![Dashboard — One place, all the answers](Screenshot_05.png)
 
 | His Fear | The Reality |
 |----------|-----------|
@@ -100,6 +115,18 @@ He looked down.
 | "Where's my money going?" | **৳740,700** invested — categorized across 10 types 📊 |
 | "Is it getting better or worse?" | July: **+৳118,373** net cash flow — first positive month! 🎉 |
 | "How much revenue total?" | **৳541,344** from **210 orders** (Jan–Jul 2026) 📈 |
+
+#### Monthly Revenue vs Net Cash Flow
+![Monthly Performance Chart](Screenshot_06.png)
+
+#### Where Is the Money Going?
+![Investment Breakdown](Screenshot_07.png)
+
+#### Top Customers
+![Customer Analytics — Know your buyers](Screenshot_08.png)
+
+#### Daily Pulse of the Business
+![Daily Performance Tracking](Screenshot_09.png)
 
 ---
 
@@ -119,6 +146,9 @@ He called me:
 
 > "I slept properly last night for the first time in months. I finally know where I stand."
 
+#### The Full Automation Pipeline
+![End-to-End Automation Pipeline](Screenshot_12.png)
+
 ---
 
 ### 💡 The Lesson:
@@ -131,6 +161,9 @@ The moment he could see his numbers clearly, the anxiety disappeared.
 
 **Data without analysis isn't just useless — it's dangerous.** It makes you doubt a business that's actually working.
 
+#### The Transformation
+![Before vs After — The Impact](Screenshot_13.png)
+
 ---
 
 Sometimes your friend doesn't need motivation or advice.
@@ -138,6 +171,8 @@ Sometimes your friend doesn't need motivation or advice.
 Sometimes they just need someone to look at their messy spreadsheet and say:
 
 > *"I got you. Give me a week."*
+
+![AI + Automation = Smarter Business](Screenshot_14.png)
 
 ---
 
